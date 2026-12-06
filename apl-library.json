@@ -1,0 +1,20 @@
+{
+  "name": "appwrite_console",
+  "package": "appwrite-console",
+  "version": "1.0.0",
+  "title": "مكتبة appwrite_console — مكتبة appwrite_console للغة APL للغة APL",
+  "description": "مكتبة appwrite_console للغة APL. كلمات عربية للغة APL تلف حزمة appwrite_console.",
+  "entry": "appwrite_console_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "appwrite-console"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "appwrite_console"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-appwrite_console"
+}
