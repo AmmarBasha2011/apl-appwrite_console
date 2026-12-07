@@ -2,7 +2,7 @@
   "name": "appwrite_console",
   "package": "appwrite-console",
   "version": "1.0.0",
-  "title": "مكتبة appwrite_console — مكتبة appwrite_console للغة APL للغة APL",
+  "title": "مكتبة appwrite_console للغة APL",
   "description": "مكتبة appwrite_console للغة APL. كلمات عربية للغة APL تلف حزمة appwrite_console.",
   "entry": "appwrite_console_funcs.py",
   "license": "PSF-2.0",
